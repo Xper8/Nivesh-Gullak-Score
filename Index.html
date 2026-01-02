@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Nivesh Gullak Score</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+</head>
+<body>
+
+
+<div class="investment-assessment">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+.investment-assessment * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+.investment-assessment {
+  background: transparent !important;
+  padding: 20px;
+}
+
+.investment-assessment .container {
+  max-width: 750px;
+  margin: 40px auto;
+  background: rgba(255,255,255,0.22);
+  backdrop-filter: blur(14px);
+  border-radius: 24px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.35);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+}
+
+.investment-assessment .form-header {
+  background: rgba(255,255,255,0.16) !important;
+  backdrop-filter: blur(8px);
+  padding: 40px;
+  text-align: center;
+  color: #000;
+}
+
+.investment-assessment .form-header h1 {
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.investment-assessment .form-header p {
+  font-size: 16px;
+  opacity: 0.9;
+  margin-top: 8px;
+}
+
+.investment-assessment .progress-container {
+  padding: 30px 40px 20px;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(8px);
+}
+
+.investment-assessment .progress-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.investment-assessment .step-text {
+  font-size: 14px;
+  font-weight: 600;
+  color: #667eea;
+}
+
+.investment-assessment .step-count {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.investment-assessment .progress-bar {
+  height: 8px;
+  background: #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.investment-assessment .progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  border-radius: 10px;
+  transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.investment-assessment .form-content {
+  padding: 30px 40px 40px;
+  background: rgba(255,255,255,0.18);
+  backdrop-filter: blur(10px);
+}
+
+.investment-assessment .step {
+  display: none;
+  animation: inv2_fadeIn 0.4s ease;
+}
+
+.investment-assessment .step.visible {
+  display: block;
+}
+
+@keyframes inv2_fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.investment-assessment .step h3 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 8px;
+}
+
+.investment-assessment .step-subtitle {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 30px;
+}
+
+.investment-assessment .form-group {
+  margin-bottom: 24px;
+}
+
+.investment-assessment .form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 8px;
+}
+
+.investment-assessment .form-group input,
+.investment-assessment .form-group select {
+  width: 100%;
+  padding: 14px 16px;
+  border: 2px solid rgba(0,0,0,0.15);
+  border-radius: 12px;
+  font-size: 15px;
+  transition: all 0.3s ease;
+  background: rgba(255,255,255,0.35) !important;
+  backdrop-filter: blur(6px);
+}
+
+.investment-assessment .form-group input:focus,
+.investment-assessment .form-group select:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.investment-assessment .form-group input::placeholder {
+  color: #9ca3af;
+}
+
+.investment-assessment .form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.investment-assessment .radio-group {
+  display: grid;
+  gap: 12px;
+}
+
+.investment-assessment .radio-option {
+  position: relative;
+}
+
+.investment-assessment .radio-option input[type="radio"] {
+  position: absolute;
+  opacity: 0;
+}
+
+.investment-assessment .radio-option label {
+  display: flex;
+  align-items: center;
+  padding: 16px 20px;
+  border: 2px solid rgba(0,0,0,0.15) !important;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: rgba(255,255,255,0.32) !important;
+  backdrop-filter: blur(6px);
+}
+
+.investment-assessment .radio-option input[type="radio"]:checked + label {
+  border-color: #667eea !important;
+  background: rgba(102,126,234,0.15) !important;
+}
+
+.investment-assessment .radio-option label:hover {
+  border-color: #667eea;
+}
+
+.investment-assessment .radio-circle {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #d1d5db;
+  border-radius: 50%;
+  margin-right: 12px;
+  position: relative;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+.investment-assessment .radio-option input[type="radio"]:checked + label .radio-circle {
+  border-color: #667eea;
+}
+
+.investment-assessment .radio-option input[type="radio"]:checked + label .radio-circle::after {
+  content: '';
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  width: 10px; height: 10px;
+  background: #667eea;
+  border-radius: 50%;
+}
+
+.investment-assessment .score-container {
+  text-align: center;
+  padding: 40px 20px;
+  background: rgba(255,255,255,0.24) !important;
+  backdrop-filter: blur(14px) !important;
+  border: 1px solid rgba(255,255,255,0.35);
+  border-radius: 16px;
+  margin: 30px 0;
+}
+
+.investment-assessment .score-container h3 {
+  font-size: 20px;
+  color: #111827;
+  margin-bottom: 30px;
+}
+
+.investment-assessment #wheel-wrapper {
+  width: 240px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.investment-assessment #scoreWheel {
+  display: block;
+  filter: drop-shadow(0 4px 12px rgba(0,0,0,0.1));
+}
+
+.investment-assessment .score-text {
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 48px;
+  font-weight: 800;
+  color: #111827;
+}
+
+.investment-assessment .score-max {
+  font-size: 20px;
+  color: #6b7280;
+  font-weight: 600;
+}
+
+.investment-assessment .category-badge {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 24px;
+  background: rgba(255,255,255,0.30) !important;
+  backdrop-filter: blur(6px);
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #667eea;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.investment-assessment .services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.investment-assessment .service-card {
+  padding: 20px;
+  border: 2px solid rgba(0,0,0,0.15) !important;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+  background: rgba(255,255,255,0.28) !important;
+  backdrop-filter: blur(8px);
+}
+
+.investment-assessment .service-card:hover {
+  border-color: #667eea;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.2);
+  background: rgba(102,126,234,0.25) !important;
+}
+
+.investment-assessment .service-card.selected {
+  border-color: #667eea !important;
+  background: rgba(102,126,234,0.25) !important;
+}
+
+.investment-assessment .service-icon {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 12px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+}
+
+.investment-assessment .service-card h4 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 6px;
+}
+
+.investment-assessment .service-card p {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.investment-assessment .form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+.investment-assessment button {
+  flex: 1;
+  padding: 16px 24px;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.investment-assessment .btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.investment-assessment .btn-primary:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.5);
+}
+
+.investment-assessment .btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.investment-assessment .btn-secondary {
+  background: white;
+  color: #667eea;
+  border: 2px solid #667eea;
+}
+
+.investment-assessment .btn-secondary:hover {
+  background: #f9fafb;
+}
+
+.investment-assessment .info-box {
+  display: flex;
+  gap: 12px;
+  padding: 16px 20px;
+  background: rgba(255,255,255,0.25) !important;
+  border-left: 4px solid rgba(245,158,11,0.55) !important;
+  backdrop-filter: blur(6px);
+  border-radius: 8px;
+  margin: 24px 0;
+}
+
+.investment-assessment .info-box-icon {
+  font-size: 20px;
+}
+
+.investment-assessment .info-box-text {
+  font-size: 14px;
+  color: #92400e;
+  line-height: 1.5;
+}
+
+.investment-assessment .success-message {
+  text-align: center;
+  padding: 60px 40px;
+  background: rgba(255,255,255,0.22);
+  border: 1px solid rgba(255,255,255,0.35);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+}
+
+.investment-assessment .success-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 24px;
+  background: linear-gradient(135deg, #10b981, #059669);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  color: white;
+  animation: inv2_scaleIn 0.5s ease;
+}
+
+@keyframes inv2_scaleIn {
+  from { transform: scale(0); }
+  to { transform: scale(1); }
+}
+
+.investment-assessment .success-message h2 {
+  font-size: 28px;
+  font-weight: 800;
+  color: #111827;
+  margin-bottom: 12px;
+}
+
+.investment-assessment .success-message p {
+  font-size: 16px;
+  color: #6b7280;
+  margin-bottom: 32px;
+}
+
+.investment-assessment .status-message {
+  padding: 12px 20px;
+  border-radius: 8px;
+  margin-top: 16px;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.investment-assessment .status-success {
+  background: rgba(16, 185, 129, 0.2);
+  color: #065f46;
+  border: 1px solid rgba(16, 185, 129, 0.4);
+}
+
+.investment-assessment .status-error {
+  background: rgba(239, 68, 68, 0.2);
+  color: #991b1b;
+  border: 1px solid rgba(239, 68, 68, 0.4);
+}
+
+@media (max-width: 768px) {
+  .investment-assessment { padding: 10px; }
+  .investment-assessment .container { margin: 20px auto; border-radius: 16px; }
+  .investment-assessment .form-header { padding: 25px 20px; }
+  .investment-assessment .form-header h1 { font-size: 24px; }
+  .investment-assessment .form-row { grid-template-columns: 1fr; }
+  .investment-assessment .services-grid { grid-template-columns: 1fr; }
+  .investment-assessment .form-actions { flex-direction: column-reverse; }
+}
+</style>
+
+<div class="container">
+  <div class="form-header">
+    <h1>Investment Assessment Form</h1>
+    <p>Discover your investment profile and personalized recommendations</p>
+  </div>
+
+  <div class="progress-container">
+    <div class="progress-info">
+      <span class="step-text" id="inv2_stepText">Investment Details</span>
+      <span class="step-count" id="inv2_stepCount">Step 1 of 5</span>
+    </div>
+    <div class="progress-bar">
+      <div class="progress-fill" id="inv2_progressFill" style="width: 20%"></div>
+    </div>
+  </div>
+
+  <div class="form-content">
+    <!-- Step 1 -->
+    <div class="step visible" id="inv2_step1">
+      <h3>Your Investment Portfolio</h3>
+      <p class="step-subtitle">Tell us about your current investments</p>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Total Investment Amount (₹) *</label>
+          <input type="number" id="inv2_totalInvestment" placeholder="e.g., 100000" required>
+        </div>
+        <div class="form-group">
+          <label>Monthly SIP Amount (₹) *</label>
+          <input type="number" id="inv2_monthlySIP" placeholder="e.g., 5000" required>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Primary Investment Type *</label>
+        <select id="inv2_investmentType" required>
+          <option value="">Select investment type</option>
+          <option value="mutual">Mutual Funds</option>
+          <option value="stocks">Stocks & Equity</option>
+          <option value="fd">Fixed Deposits</option>
+          <option value="bonds">Bonds</option>
+          <option value="none">Not Invested Yet</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Investment Experience *</label>
+        <select id="inv2_experience" required>
+          <option value="">Select your experience level</option>
+          <option value="beginner">Beginner (Less than 1 year)</option>
+          <option value="intermediate">Intermediate (1-3 years)</option>
+          <option value="expert">Expert (3+ years)</option>
+        </select>
+      </div>
+
+      <div class="form-actions">
+        <button class="btn-primary" type="button" onclick="inv2_nextStep()">Continue →</button>
+      </div>
+    </div>
+
+    <!-- Step 2 -->
+    <div class="step" id="inv2_step2">
+      <h3>Financial Profile</h3>
+      <p class="step-subtitle">Help us understand your financial goals</p>
+
+      <div class="form-group">
+        <label>Risk Appetite *</label>
+        <div class="radio-group">
+          <div class="radio-option">
+            <input type="radio" id="inv2_riskLow" name="inv2_risk" value="low">
+            <label for="inv2_riskLow">
+              <span class="radio-circle"></span>
+              <div><strong>Conservative</strong> - I prefer stable, low-risk investments</div>
+            </label>
+          </div>
+          <div class="radio-option">
+            <input type="radio" id="inv2_riskMedium" name="inv2_risk" value="medium">
+            <label for="inv2_riskMedium">
+              <span class="radio-circle"></span>
+              <div><strong>Moderate</strong> - I'm comfortable with balanced risk</div>
+            </label>
+          </div>
+          <div class="radio-option">
+            <input type="radio" id="inv2_riskHigh" name="inv2_risk" value="high">
+            <label for="inv2_riskHigh">
+              <span class="radio-circle"></span>
+              <div><strong>Aggressive</strong> - I seek high returns with higher risk</div>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Do you currently have any loans? *</label>
+        <div class="radio-group">
+          <div class="radio-option">
+            <input type="radio" id="inv2_loanYes" name="inv2_loan" value="yes" onchange="inv2_toggleLoanAmount()">
+            <label for="inv2_loanYes">
+              <span class="radio-circle"></span>
+              <strong>Yes</strong>
+            </label>
+          </div>
+          <div class="radio-option">
+            <input type="radio" id="inv2_loanNo" name="inv2_loan" value="no" onchange="inv2_toggleLoanAmount()">
+            <label for="inv2_loanNo">
+              <span class="radio-circle"></span>
+              <strong>No</strong>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-group" id="inv2_loanAmountGroup" style="display:none;">
+        <label>Total Loan Amount (₹)</label>
+        <input type="number" id="inv2_loanAmount" placeholder="Enter your total loan amount">
+      </div>
+
+      <div class="form-actions">
+        <button class="btn-secondary" type="button" onclick="inv2_prevStep()">← Back</button>
+        <button class="btn-primary" type="button" onclick="inv2_nextStep()">Continue →</button>
+      </div>
+    </div>
+
+    <!-- Step 3 -->
+    <div class="step" id="inv2_step3">
+      <h3>Let's start with your details</h3>
+      <p class="step-subtitle">We need this information to personalize your experience</p>
+
+      <div class="form-group">
+        <label>Full Name *</label>
+        <input type="text" id="inv2_name" placeholder="Enter your full name" required>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>State *</label>
+          <select id="inv2_state" required>
+            <option value="">Select State</option>
+            <option value="Andhra Pradesh">Andhra Pradesh</option>
+            <option value="Arunachal Pradesh">Arunachal Pradesh</option>
+            <option value="Assam">Assam</option>
+            <option value="Bihar">Bihar</option>
+            <option value="Chhattisgarh">Chhattisgarh</option>
+            <option value="Goa">Goa</option>
+            <option value="Gujarat">Gujarat</option>
+            <option value="Haryana">Haryana</option>
+            <option value="Himachal Pradesh">Himachal Pradesh</option>
+            <option value="Jharkhand">Jharkhand</option>
+            <option value="Karnataka">Karnataka</option>
+            <option value="Kerala">Kerala</option>
+            <option value="Madhya Pradesh">Madhya Pradesh</option>
+            <option value="Maharashtra">Maharashtra</option>
+            <option value="Manipur">Manipur</option>
+            <option value="Meghalaya">Meghalaya</option>
+            <option value="Mizoram">Mizoram</option>
+            <option value="Nagaland">Nagaland</option>
+            <option value="Odisha">Odisha</option>
+            <option value="Punjab">Punjab</option>
+            <option value="Rajasthan">Rajasthan</option>
+            <option value="Sikkim">Sikkim</option>
+            <option value="Tamil Nadu">Tamil Nadu</option>
+            <option value="Telangana">Telangana</option>
+            <option value="Tripura">Tripura</option>
+            <option value="Uttar Pradesh">Uttar Pradesh</option>
+            <option value="Uttarakhand">Uttarakhand</option>
+            <option value="West Bengal">West Bengal</option>
+            <option value="Delhi">Delhi</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>City *</label>
+          <input type="text" id="inv2_city" placeholder="Enter your city" required />
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Mobile Number *</label>
+          <input type="tel" id="inv2_phone" placeholder="+91 XXXXX XXXXX" maxlength="10" required>
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" id="inv2_email" placeholder="you@example.com">
+        </div>
+      </div>
+
+      <div class="form-actions">
+        <button class="btn-secondary" type="button" onclick="inv2_prevStep()">← Back</button>
+        <button class="btn-primary" type="button" onclick="inv2_calculateScore()">Calculate Score →</button>
+      </div>
+    </div>
+
+    <!-- Step 4 -->
+    <div class="step" id="inv2_step4">
+      <div class="score-container">
+        <h3>Your Investment Score</h3>
+        <div id="wheel-wrapper">
+          <svg id="scoreWheel" width="240" height="240" viewBox="0 0 240 240">
+            <circle cx="120" cy="120" r="100" stroke="#e5e7eb" stroke-width="24" fill="none"></circle>
+            <circle id="inv2_scoreArc" cx="120" cy="120" r="100" stroke="#667eea" stroke-width="24" fill="none" stroke-linecap="round" transform="rotate(-90 120 120)" style="transition: stroke-dashoffset 1.5s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.5s ease;"></circle>
+          </svg>
+          <div class="score-text">
+            <span id="inv2_scoreLabel">0</span>
+            <div class="score-max">/100</div>
+          </div>
+        </div>
+        <div class="category-badge" id="inv2_categoryLabel">Calculating...</div>
+      </div>
+
+      <div class="info-box">
+        <div class="info-box-icon">💡</div>
+        <div class="info-box-text">
+          Your score is calculated based on investment amount, SIP contributions, experience, risk appetite, and loan obligations. Higher scores indicate stronger investment profiles.
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Would you like to upgrade your investment plan? *</label>
+        <div class="radio-group">
+          <div class="radio-option">
+            <input type="radio" id="inv2_upgradeYes" name="inv2_upgrade" value="yes" onchange="inv2_toggleServices()">
+            <label for="inv2_upgradeYes">
+              <span class="radio-circle"></span>
+              <strong>Yes, I'm interested in premium services</strong>
+            </label>
+          </div>
+          <div class="radio-option">
+            <input type="radio" id="inv2_upgradeNo" name="inv2_upgrade" value="no" onchange="inv2_toggleServices()">
+            <label for="inv2_upgradeNo">
+              <span class="radio-circle"></span>
+              <strong>No, I'll continue with my current plan</strong>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div id="inv2_servicesSection" style="display:none;">
+        <h3 style="margin-top:30px;margin-bottom:16px;">Choose Your Service</h3>
+        <p class="step-subtitle">Select the service you're interested in</p>
+        <div class="services-grid">
+          <div class="service-card" onclick="inv2_selectService(this,'sip')">
+            <div class="service-icon">📈</div>
+            <h4>SIP Plans</h4>
+            <p>Systematic investment planning</p>
+          </div>
+          <div class="service-card" onclick="inv2_selectService(this,'mutual-funds')">
+            <div class="service-icon">💼</div>
+            <h4>Mutual Funds</h4>
+            <p>Diversified fund options</p>
+          </div>
+          <div class="service-card" onclick="inv2_selectService(this,'wealth-management')">
+            <div class="service-icon">💎</div>
+            <h4>Wealth Management</h4>
+            <p>Premium portfolio services</p>
+          </div>
+          <div class="service-card" onclick="inv2_selectService(this,'tax-planning')">
+            <div class="service-icon">🎯</div>
+            <h4>Tax Planning</h4>
+            <p>Save more on taxes</p>
+          </div>
+        </div>
+        <input type="hidden" id="inv2_selectedService">
+      </div>
+
+      <div id="inv2_statusMessage" class="status-message" style="display:none;"></div>
+
+      <div class="form-actions">
+        <button class="btn-secondary" type="button" onclick="inv2_prevStep()">← Back</button>
+        <button class="btn-primary" type="button" id="inv2_finalButton" onclick="inv2_submitForm()">Submit Assessment</button>
+      </div>
+    </div>
+
+    <!-- Step 5 -->
+    <div class="step" id="inv2_step5">
+      <div class="success-message">
+        <div class="success-icon">✓</div>
+        <h2>Thank You!</h2>
+        <p id="inv2_successMessage">Your assessment has been submitted successfully.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Firebase SDKs (WordPress Compatible) -->
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+
+<script>
+// Initialize Firebase
+(function() {
+  const firebaseConfig = {
+    apiKey: "AIzaSyAevNaUrTiAqGpvRcSZYyctjWv0wM0szNA",
+    authDomain: "investment-assessment.firebaseapp.com",
+    projectId: "investment-assessment",
+    storageBucket: "investment-assessment.appspot.com",
+    messagingSenderId: "149818500818",
+    appId: "1:149818500818:web:3630498e65bf26b8e6af0b"
+  };
+
+  // Initialize Firebase only if not already initialized
+  if (!firebase.apps.length) {
+    firebase.initializeApp(firebaseConfig);
+  }
+  
+  window.inv2_db = firebase.firestore();
+  console.log('Firebase initialized successfully');
+})();
+</script>
+
+<script>
+(function() {
+  let inv2_currentStep = 1;
+  let inv2_selectedServiceUrl = '';
+
+  const inv2_serviceUrls = {
+    'sip': 'https://yourwebsite.com/services/sip-plans',
+    'mutual-funds': 'https://yourwebsite.com/services/mutual-funds',
+    'wealth-management': 'https://yourwebsite.com/services/wealth-management',
+    'tax-planning': 'https://yourwebsite.com/services/tax-planning'
+  };
+
+  const inv2_stepTitles = [
+    'Investment Details',
+    'Financial Profile',
+    'Personal Information',
+    'Your Score & Upgrade',
+    'Completion'
+  ];
+
+  function inv2_updateProgress() {
+    const progress = (inv2_currentStep / 5) * 100;
+    document.getElementById('inv2_progressFill').style.width = progress + '%';
+    document.getElementById('inv2_stepText').textContent = inv2_stepTitles[inv2_currentStep - 1];
+    document.getElementById('inv2_stepCount').textContent = `Step ${inv2_currentStep} of 5`;
+  }
+
+  function inv2_showStep(step) {
+    document.querySelectorAll('.investment-assessment .step').forEach(s => s.classList.remove('visible'));
+    document.getElementById('inv2_step' + step).classList.add('visible');
+    inv2_currentStep = step;
+    inv2_updateProgress();
+
+    const container = document.querySelector('.investment-assessment .container');
+    if (container) container.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  function inv2_validateStep() {
+    const step = document.getElementById('inv2_step' + inv2_currentStep);
+    const inputs = step.querySelectorAll('input[required], select[required]');
+    
+    for (let input of inputs) {
+      if (input.type !== 'radio' && !input.value.trim()) {
+        alert('Please fill in all required fields');
+        input.focus();
+        return false;
+      }
+      if (input.type === 'radio') {
+        const radios = step.querySelectorAll(`input[name="${input.name}"]`);
+        const checked = Array.from(radios).some(r => r.checked);
+        if (!checked) {
+          alert('Please select an option');
+          return false;
+        }
+      }
+    }
+    return true;
+  }
+
+  window.inv2_nextStep = function() {
+    if (inv2_validateStep()) {
+      inv2_showStep(inv2_currentStep + 1);
+    }
+  };
+
+  window.inv2_prevStep = function() {
+    inv2_showStep(inv2_currentStep - 1);
+  };
+
+  window.inv2_toggleLoanAmount = function() {
+    const loanYes = document.getElementById('inv2_loanYes').checked;
+    document.getElementById('inv2_loanAmountGroup').style.display = loanYes ? 'block' : 'none';
+  };
+
+  window.inv2_toggleServices = function() {
+    const upgradeYes = document.getElementById('inv2_upgradeYes').checked;
+    const servicesSection = document.getElementById('inv2_servicesSection');
+    const finalButton = document.getElementById('inv2_finalButton');
+    servicesSection.style.display = upgradeYes ? 'block' : 'none';
+    finalButton.textContent = upgradeYes ? 'Continue to Service →' : 'Submit Assessment';
+  };
+
+  window.inv2_selectService = function(card, service) {
+    document.querySelectorAll('.investment-assessment .service-card').forEach(c => c.classList.remove('selected'));
+    card.classList.add('selected');
+    document.getElementById('inv2_selectedService').value = service;
+    inv2_selectedServiceUrl = inv2_serviceUrls[service];
+  };
+
+  window.inv2_calculateScore = function() {
+    if (!inv2_validateStep()) return;
+
+    let score = 0;
+    let inv = +document.getElementById('inv2_totalInvestment').value || 0;
+    let sip = +document.getElementById('inv2_monthlySIP').value || 0;
+    let risk = document.querySelector('input[name="inv2_risk"]:checked')?.value || '';
+    let exp = document.getElementById('inv2_experience').value;
+    let loan = document.querySelector('input[name="inv2_loan"]:checked')?.value || '';
+    let loanAmt = +document.getElementById('inv2_loanAmount').value || 0;
+
+    // Calculate score based on investment amount (25 points max)
+    if (inv >= 500000) score += 25;
+    else if (inv >= 200000) score += 22;
+    else if (inv >= 100000) score += 20;
+    else if (inv >= 50000) score += 15;
+    else if (inv >= 25000) score += 12;
+    else score += 8;
+
+    // Calculate score based on SIP amount (25 points max)
+    if (sip >= 20000) score += 25;
+    else if (sip >= 10000) score += 22;
+    else if (sip >= 5000) score += 18;
+    else if (sip >= 2000) score += 14;
+    else if (sip >= 1000) score += 10;
+    else score += 6;
+
+    // Calculate score based on risk appetite (20 points max)
+    if (risk === 'high') score += 20;
+    else if (risk === 'medium') score += 15;
+    else if (risk === 'low') score += 10;
+
+    // Calculate score based on experience (15 points max)
+    if (exp === 'expert') score += 15;
+    else if (exp === 'intermediate') score += 10;
+    else if (exp === 'beginner') score += 5;
+
+    // Calculate score based on loan status (15 points max)
+    if (loan === 'no') score += 15;
+    else if (loan === 'yes') {
+      if (loanAmt < 100000) score += 12;
+      else if (loanAmt < 500000) score += 8;
+      else score += 4;
+    }
+
+    score = Math.min(score, 100);
+
+    inv2_showStep(4);
+
+    setTimeout(() => {
+      inv2_animateWheel(score);
+    }, 150);
+  };
+
+  function inv2_animateWheel(score) {
+    let circle = document.getElementById('inv2_scoreArc');
+    let label = document.getElementById('inv2_scoreLabel');
+    let category = document.getElementById('inv2_categoryLabel');
+    const radius = 100;
+    const circumference = 2 * Math.PI * radius;
+    const offset = circumference - (score / 100 * circumference);
+
+    let color = '#ef4444';
+    if (score >= 80) color = '#10b981';
+    else if (score >= 60) color = '#3b82f6';
+    else if (score >= 40) color = '#f59e0b';
+
+    circle.style.strokeDasharray = circumference;
+    circle.style.strokeDashoffset = circumference;
+    circle.style.stroke = color;
+
+    requestAnimationFrame(() => {
+      circle.style.strokeDashoffset = offset;
+    });
+
+    let current = 0;
+    const increment = score / 50;
+    const timer = setInterval(() => {
+      current += increment;
+      if (current >= score) {
+        current = score;
+        clearInterval(timer);
+      }
+      label.textContent = Math.round(current);
+    }, 30);
+
+    if (score >= 80) {
+      category.textContent = '🏆 Excellent Investor';
+      category.style.color = '#10b981';
+    } else if (score >= 60) {
+      category.textContent = '⭐ Good Investor';
+      category.style.color = '#3b82f6';
+    } else if (score >= 40) {
+      category.textContent = '📈 Growing Investor';
+      category.style.color = '#f59e0b';
+    } else {
+      category.textContent = '🌱 Beginner Investor';
+      category.style.color = '#ef4444';
+    }
+  }
+
+  function inv2_showStatus(message, isError = false) {
+    const statusEl = document.getElementById('inv2_statusMessage');
+    statusEl.className = 'status-message ' + (isError ? 'status-error' : 'status-success');
+    statusEl.textContent = message;
+    statusEl.style.display = 'block';
+    
+    setTimeout(() => {
+      statusEl.style.display = 'none';
+    }, 5000);
+  }
+
+  window.inv2_submitForm = async function() {
+    const finalButton = document.getElementById('inv2_finalButton');
+    
+    // Validate upgrade selection
+    if (!document.querySelector('input[name="inv2_upgrade"]:checked')) {
+      alert('Please select whether you want to upgrade.');
+      return;
+    }
+
+    const upgradeYes = document.getElementById('inv2_upgradeYes').checked;
+
+    // If upgrade selected, check if service is selected
+    if (upgradeYes) {
+      const selectedService = document.getElementById('inv2_selectedService').value;
+      if (!selectedService) {
+        alert('Please select a service to continue');
+        return;
+      }
+    }
+
+    // Disable button to prevent double submission
+    finalButton.disabled = true;
+    finalButton.textContent = 'Submitting...';
+
+    try {
+      // Collect all form data
+      const formData = {
+        name: document.getElementById('inv2_name').value,
+        phone: document.getElementById('inv2_phone').value,
+        email: document.getElementById('inv2_email').value || 'N/A',
+        state: document.getElementById('inv2_state').value,
+        city: document.getElementById('inv2_city').value,
+        totalInvestment: document.getElementById('inv2_totalInvestment').value,
+        monthlySip: document.getElementById('inv2_monthlySIP').value,
+        investmentType: document.getElementById('inv2_investmentType').value,
+        experience: document.getElementById('inv2_experience').value,
+        risk: document.querySelector('input[name="inv2_risk"]:checked').value,
+        loan: document.querySelector('input[name="inv2_loan"]:checked').value,
+        loanAmount: document.querySelector('input[name="inv2_loan"]:checked').value === 'yes' 
+          ? document.getElementById('inv2_loanAmount').value 
+          : 'N/A',
+        score: document.getElementById('inv2_scoreLabel').textContent,
+        category: document.getElementById('inv2_categoryLabel').textContent,
+        upgrade: document.querySelector('input[name="inv2_upgrade"]:checked').value,
+        service: document.getElementById('inv2_selectedService').value || 'None',
+        timestamp: firebase.firestore.FieldValue.serverTimestamp(),
+        submittedAt: new Date().toISOString()
+      };
+
+      console.log('Submitting data to Firebase:', formData);
+
+      // Save to Firebase Firestore
+      const docRef = await window.inv2_db.collection('assessments').add(formData);
+
+      console.log('Document written with ID:', docRef.id);
+      inv2_showStatus('✓ Data saved successfully!');
+
+      // Redirect or show success
+      if (upgradeYes && inv2_selectedServiceUrl) {
+        document.getElementById('inv2_successMessage').textContent = 'Redirecting you to your selected service...';
+        inv2_showStep(5);
+        setTimeout(() => {
+          window.location.href = inv2_selectedServiceUrl;
+        }, 2000);
+      } else {
+        document.getElementById('inv2_successMessage').textContent = 'Thank you for completing the assessment. Our team will contact you soon!';
+        inv2_showStep(5);
+      }
+
+    } catch (error) {
+      console.error('Error adding document:', error);
+      inv2_showStatus('❌ Error: ' + error.message, true);
+      
+      // Re-enable button
+      finalButton.disabled = false;
+      finalButton.textContent = upgradeYes ? 'Continue to Service →' : 'Submit Assessment';
+    }
+  };
+
+  // Initialize progress on load
+  inv2_updateProgress();
+})();
+</script>
+
+</div>
